@@ -1,9 +1,10 @@
 ---
 title: 关于
-date: 2018-03-11 16:59:00
-updated: 2025-10-14 22:38:31
+date: 2018-03-11T16:59:00.000Z
+updated: 2025-10-14T22:38:31.000Z
 pageLayout: doc
 permalink: /about/
+createTime: 2026/12/27 00:44:06
 ---
 
 ### ::mingcute:web-fill /#1dd0fd:: 网站简介
