@@ -1,0 +1,1 @@
+import{A as e,G as t,H as n,T as r,Z as i,ut as a,yt as o}from"./vue-3jyY25pa.js";var s=e({__name:`VPMark`,setup(e){let s=i(`mark`),c=a(!0);return(e,i)=>(n(),r(`mark`,{ref_key:`mark`,ref:s,class:o([`vp-mark`,{active:c.value}])},[t(e.$slots,`default`)],2))}});export{s as t};
